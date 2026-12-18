@@ -2,9 +2,13 @@
 
 # 小k提示词助手
 
-把一个AI绘画提示词生成的辅助工具，支持识别图片并反推图片提示词（可支持NSFW内容）。粘贴图片，挑选提示词，并在提示词库中自定义添加内容，拖动排序，编辑提示词权重，再按 **NovelAI V4+** 或 **SD WebUI** 的格式复制。
+小k是一款 AI 绘画提示词助手，支持从图片反推提示词，包括 NSFW 图片。粘贴图片，挑选提示词，并在提示词库中自定义添加内容，拖动排序，编辑提示词权重，再按 **NovelAI V4+** 或 **SD WebUI** 的格式复制。
 
 Windows 10 / 11 x64 · 本地推理 · 无需 API Key · 支持 GPU 和 CPU
+
+**[下载标准版 · EVA](https://github.com/pcbitter/XiaoK-Prompt-Assistant/releases/download/v1.0.0/XiaoK-v1.0.0-Standard.zip)**　|　**[下载轻量版 · ViT](https://github.com/pcbitter/XiaoK-Prompt-Assistant/releases/download/v1.0.0/XiaoK-v1.0.0-Lite.zip)**　|　[查看发布说明](https://github.com/pcbitter/XiaoK-Prompt-Assistant/releases/tag/v1.0.0)
+
+两个版本任选一个。需要 64 位 Python，首次启动自动下载对应模型。
 
 ![小k提示词助手用项目图标反推标签的界面](docs/preview.png)
 
@@ -22,8 +26,8 @@ Windows 10 / 11 x64 · 本地推理 · 无需 API Key · 支持 GPU 和 CPU
 ## 第一次运行
 
 1. 安装 [Python 3.14 64 位](https://www.python.org/downloads/windows/)。确保命令提示符中能运行 `py -3` 或 `python`。
-2. 在仓库首页选择 **Code → Download ZIP**，解压到可写目录，例如 `D:\XiaoK`。
-3. 打开 `standard` 或 `lite` 文件夹，双击其中的 `start.cmd`。首次启动需要联网，请等待安装依赖、下载模型和校验文件完成。
+2. 从上方下载标准版或轻量版，解压到可写目录，例如 `D:\XiaoK`。
+3. 打开解压后的 `standard` 或 `lite` 文件夹，双击其中的 `start.cmd`。首次启动需要联网，请等待安装依赖、下载模型和校验文件完成。
 4. 浏览器会打开本机页面。使用时保持终端窗口开启，退出时关闭该窗口。后续可离线使用。
 
 ## 用一张图试试
